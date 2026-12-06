@@ -1,0 +1,204 @@
+{
+  "name": "Kam qolgan tovarlar",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "2b7e3795-7fb6-4efa-a5ec-80ef6ad400d6",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.moysklad.ru/api/remap/1.2/report/stock/bystore",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "filter",
+              "value": "stockMode=positiveOnly"
+            },
+            {
+              "name": "limit",
+              "value": "1000"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "f88c21b0-2f07-491a-a922-00b5bb9cef5b",
+      "name": "Qoldiq",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        224,
+        0
+      ],
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "7Hpsi5KTY1YYv1D0",
+          "name": "MoySklad"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "https://api.moysklad.ru/api/remap/1.2/entity/product",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "limit",
+              "value": "1000"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a5933321-c3fd-4247-9584-01a9083d6dc8",
+      "name": "Tovarlar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        448,
+        0
+      ],
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "7Hpsi5KTY1YYv1D0",
+          "name": "MoySklad"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Sozlamalar\nconst KAM = 2;        // shu sondan kam yoki teng qolsa: \"kam qolgan\"\nconst KORSATISH = 5;  // har bir filialdan nechta tovar ko'rsatiladi\n\n// HTML uchun xavfsiz matn (nomda < > & bo'lsa, Telegram xato bermasin)\nconst h = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\n// 1. Tovar nomlari: id -> nom\nconst nomlar = {};\nfor (const t of $('Tovarlar').first().json.rows) {\n  nomlar[t.id] = t.name;\n}\n\n// 2. Qoldiqni filial bo'yicha yig'ish\nconst filiallar = {};\nfor (const row of $('Qoldiq').first().json.rows) {\n  const id = row.meta.href.split('/').pop().split('?')[0];\n  for (const s of row.stockByStore) {\n    if (s.stock > KAM) continue;\n    if (!filiallar[s.name]) filiallar[s.name] = [];\n    filiallar[s.name].push({ nom: nomlar[id] || id, soni: s.stock });\n  }\n}\n\n// 3. Xabar matni\nconst bugun = new Date().toLocaleDateString('ru-RU', { timeZone: 'Asia/Tashkent' });\nlet matn = `📦 <b>Kam qolgan tovarlar</b> (${bugun})\\n`;\n\nfor (const filial of Object.keys(filiallar).sort()) {\n  const tovarlar = filiallar[filial].sort((a, b) => a.soni - b.soni);\n  const tugagan = tovarlar.filter((t) => t.soni <= 0).length;\n  matn += `\\n🏬 <b>${h(filial)}</b>: ${tugagan} ta tugagan, ${tovarlar.length - tugagan} ta kam qolgan\\n`;\n  for (const t of tovarlar.slice(0, KORSATISH)) {\n    matn += t.soni <= 0 ? `🔴 ${h(t.nom)}: tugagan\\n` : `🟠 ${h(t.nom)}: ${t.soni} dona\\n`;\n  }\n  if (tovarlar.length > KORSATISH) matn += `… va yana ${tovarlar.length - KORSATISH} ta\\n`;\n}\n\nif (Object.keys(filiallar).length === 0) matn += '\\n✅ Hamma filialda tovar yetarli.';\n\nreturn [{ json: { matn } }];"
+      },
+      "id": "c0a35333-b7a2-45a3-96d3-dd90bd12b002",
+      "name": "Xabar",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_CHAT_ID",
+        "text": "={{ $json.matn }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "0c1fcc99-b4dd-4e78-b74e-e82ea3c53470",
+      "name": "Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        880,
+        0
+      ],
+      "webhookId": "c9c4b13e-d7a0-4d7f-a825-d5fd9fdeb33f",
+      "credentials": {
+        "telegramApi": {
+          "id": "nybpQxHIs4f88FQv",
+          "name": "Telegram valyuta bot"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Qoldiq",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Qoldiq": {
+      "main": [
+        [
+          {
+            "node": "Tovarlar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tovarlar": {
+      "main": [
+        [
+          {
+            "node": "Xabar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Xabar": {
+      "main": [
+        [
+          {
+            "node": "Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Tashkent"
+  },
+  "versionId": "1f5a0928-d03f-46ca-bcad-9d5921ba36c4",
+  "meta": {
+    "instanceId": ""
+  },
+  "id": "Z9fX4yQimiWrw5ef",
+  "tags": []
+}

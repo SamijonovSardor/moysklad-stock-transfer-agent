@@ -1,4 +1,4 @@
-# Qoldiq agenti: Make versiyasi
+# Tovar ko'chirish agenti: Make versiyasi
 
 Bu xuddi o'sha bot, faqat serversiz: kod Make'da ishlaydi. Telegram'dan har bir xabar yoki tugma bosilishi kelganda Make bitta Python skriptni ishga tushiradi. Skript MoySklad, OpenRouter va Telegram bilan o'zi gaplashadi. Botning holati (takliflar, qarorlar, savollar statistikasi) Make Data store'da saqlanadi.
 

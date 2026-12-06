@@ -1,4 +1,4 @@
-# Qoldiq agenti
+# Tovar ko'chirish agenti (MoySklad + Telegram)
 
 Bolalar tovarlari do'konlari tarmog'i uchun AI agent. U har kuni ertalab bir filialda sotilmay turgan va boshqa filialda tugayotgan tovarni topadi. Keyin uni ko'chirishni Telegram'da taklif qiladi. Menejer tasdiqlasa, MoySklad'da ko'chirish hujjati yaratiladi.
 
@@ -123,9 +123,9 @@ Birinchi buyruq faqat nima yaratilishini ko'rsatadi, ikkinchisi yozadi. Skriptni
 {
   "mcpServers": {
     "qoldiq": {
-      "command": "C:\\yo'l\\qoldiq-agent\\.venv\\Scripts\\python.exe",
+      "command": "C:\\yo'l\\moysklad-stock-transfer-agent\\.venv\\Scripts\\python.exe",
       "args": ["-m", "qoldiq", "mcp"],
-      "env": { "PYTHONPATH": "C:\\yo'l\\qoldiq-agent" }
+      "env": { "PYTHONPATH": "C:\\yo'l\\moysklad-stock-transfer-agent" }
     }
   }
 }
@@ -148,7 +148,14 @@ Birinchi buyruq faqat nima yaratilishini ko'rsatadi, ikkinchisi yozadi. Skriptni
 
 ## Make versiyasi (serversiz)
 
-Xuddi shu botni server ijaraga olmasdan Make'da ishlatish mumkin. Make har bir Telegram xabari kelganda shu koddan yig'ilgan bitta Python skriptni ishga tushiradi, holat esa Make Data store'da saqlanadi. Qadamma-qadam qo'llanma: [make/README.md](make/README.md).
+Xuddi shu botni server ijaraga olmasdan Make'da ishlatish mumkin. Make har bir Telegram xabari kelganda shu koddan yig'ilgan bitta Python skriptni ishga tushiradi, holat esa Make Data store'da saqlanadi. Bu yo'l Make Code modulini talab qiladi, u esa faqat pullik tariflarda bor. Qadamma-qadam qo'llanma: [make/README.md](make/README.md).
+
+## No-code avtomatlashtirishlar
+
+Xuddi shu to'qima tarmoq uchun n8n va Make'da qurilgan ikki ish [automations/](automations/) papkasida:
+
+- **n8n:** har kuni 09:00 da MoySklad'dan har bir filialda tugagan va kam qolgan tovarlarni Telegram'ga yuboradi.
+- **Make:** Telegram buyurtma boti. Buyurtmalarni Google Sheets'ga yozadi, menejer ularni tugma bilan tasdiqlaydi.
 
 ## Cheklovlar
 
@@ -176,5 +183,6 @@ qoldiq/
   mcp_server.py    MCP server (stdio)
 scripts/           make_demo.py, seed_moysklad.py
 make/              Make versiyasi: yig'ilgan skript, build.py, qo'llanma
+automations/       n8n workflow va Make blueprint (no-code ishlar)
 tests/
 ```
