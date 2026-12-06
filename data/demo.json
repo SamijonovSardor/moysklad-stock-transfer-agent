@@ -1,0 +1,2523 @@
+{
+ "note": "Fictional data for the demo mode. Not a real company's figures.",
+ "generated_at": "2026-12-05T08:30:00",
+ "window_long": 60,
+ "window_short": 14,
+ "stores": [
+  {
+   "id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "name": "Chilonzor"
+  },
+  {
+   "id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "name": "Yunusobod"
+  },
+  {
+   "id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "name": "Sergeli"
+  },
+  {
+   "id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "name": "Mirzo Ulug'bek"
+  },
+  {
+   "id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "name": "Yakkasaroy"
+  }
+ ],
+ "products": [
+  {
+   "id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "name": "Kombinezon qishki 68",
+   "article": "KZQ-68",
+   "category": "Kiyim",
+   "unit_cost": 185000
+  },
+  {
+   "id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "name": "Kombinezon qishki 74",
+   "article": "KZQ-74",
+   "category": "Kiyim",
+   "unit_cost": 185000
+  },
+  {
+   "id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "name": "Kombinezon qishki 80",
+   "article": "KZQ-80",
+   "category": "Kiyim",
+   "unit_cost": 185000
+  },
+  {
+   "id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "name": "Kombinezon qishki 86",
+   "article": "KZQ-86",
+   "category": "Kiyim",
+   "unit_cost": 185000
+  },
+  {
+   "id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "name": "Bodi paxta, 3 dona 56",
+   "article": "BDP-56",
+   "category": "Kiyim",
+   "unit_cost": 69000
+  },
+  {
+   "id": "97673569-4630-524e-8715-32158d7317fb",
+   "name": "Bodi paxta, 3 dona 62",
+   "article": "BDP-62",
+   "category": "Kiyim",
+   "unit_cost": 69000
+  },
+  {
+   "id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "name": "Bodi paxta, 3 dona 68",
+   "article": "BDP-68",
+   "category": "Kiyim",
+   "unit_cost": 69000
+  },
+  {
+   "id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "name": "Bodi paxta, 3 dona 74",
+   "article": "BDP-74",
+   "category": "Kiyim",
+   "unit_cost": 69000
+  },
+  {
+   "id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "name": "Kurtka demisezon 98",
+   "article": "KRD-98",
+   "category": "Kiyim",
+   "unit_cost": 240000
+  },
+  {
+   "id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "name": "Kurtka demisezon 104",
+   "article": "KRD-104",
+   "category": "Kiyim",
+   "unit_cost": 240000
+  },
+  {
+   "id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "name": "Kurtka demisezon 110",
+   "article": "KRD-110",
+   "category": "Kiyim",
+   "unit_cost": 240000
+  },
+  {
+   "id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "name": "Kurtka demisezon 116",
+   "article": "KRD-116",
+   "category": "Kiyim",
+   "unit_cost": 240000
+  },
+  {
+   "id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "name": "Pijama flanel 92",
+   "article": "PJF-92",
+   "category": "Kiyim",
+   "unit_cost": 78000
+  },
+  {
+   "id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "name": "Pijama flanel 98",
+   "article": "PJF-98",
+   "category": "Kiyim",
+   "unit_cost": 78000
+  },
+  {
+   "id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "name": "Pijama flanel 104",
+   "article": "PJF-104",
+   "category": "Kiyim",
+   "unit_cost": 78000
+  },
+  {
+   "id": "2e345831-51d8-5551-91de-6095418e1810",
+   "name": "Shapka trikotaj 46",
+   "article": "SHT-46",
+   "category": "Kiyim",
+   "unit_cost": 45000
+  },
+  {
+   "id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "name": "Shapka trikotaj 48",
+   "article": "SHT-48",
+   "category": "Kiyim",
+   "unit_cost": 45000
+  },
+  {
+   "id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "name": "Shapka trikotaj 50",
+   "article": "SHT-50",
+   "category": "Kiyim",
+   "unit_cost": 45000
+  },
+  {
+   "id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "name": "Botinka qishki 22",
+   "article": "BTQ-22",
+   "category": "Poyabzal",
+   "unit_cost": 210000
+  },
+  {
+   "id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "name": "Botinka qishki 24",
+   "article": "BTQ-24",
+   "category": "Poyabzal",
+   "unit_cost": 210000
+  },
+  {
+   "id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "name": "Botinka qishki 26",
+   "article": "BTQ-26",
+   "category": "Poyabzal",
+   "unit_cost": 210000
+  },
+  {
+   "id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "name": "Botinka qishki 28",
+   "article": "BTQ-28",
+   "category": "Poyabzal",
+   "unit_cost": 210000
+  },
+  {
+   "id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "name": "Krossovka yengil 25",
+   "article": "KRY-25",
+   "category": "Poyabzal",
+   "unit_cost": 155000
+  },
+  {
+   "id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "name": "Krossovka yengil 27",
+   "article": "KRY-27",
+   "category": "Poyabzal",
+   "unit_cost": 155000
+  },
+  {
+   "id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "name": "Krossovka yengil 29",
+   "article": "KRY-29",
+   "category": "Poyabzal",
+   "unit_cost": 155000
+  },
+  {
+   "id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "name": "Konstruktor, 500 detal",
+   "article": "KNS-500",
+   "category": "O'yinchoqlar",
+   "unit_cost": 165000
+  },
+  {
+   "id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "name": "Radio boshqariladigan mashina",
+   "article": "RBM-01",
+   "category": "O'yinchoqlar",
+   "unit_cost": 290000
+  },
+  {
+   "id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "name": "Qo'g'irchoq uyi",
+   "article": "QUY-02",
+   "category": "O'yinchoqlar",
+   "unit_cost": 420000
+  },
+  {
+   "id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "name": "Yumshoq ayiq, 60 sm",
+   "article": "AYQ-60",
+   "category": "O'yinchoqlar",
+   "unit_cost": 95000
+  },
+  {
+   "id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "name": "Rivojlantiruvchi gilamcha",
+   "article": "RGL-01",
+   "category": "O'yinchoqlar",
+   "unit_cost": 260000
+  },
+  {
+   "id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "name": "Pazl, 1000 bo'lak",
+   "article": "PZL-1000",
+   "category": "O'yinchoqlar",
+   "unit_cost": 70000
+  },
+  {
+   "id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "name": "Temir yo'l to'plami",
+   "article": "TYT-03",
+   "category": "O'yinchoqlar",
+   "unit_cost": 350000
+  },
+  {
+   "id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "name": "Taglik 4 (7-14 kg), 52 dona",
+   "article": "TGL-4",
+   "category": "Gigiyena",
+   "unit_cost": 118000
+  },
+  {
+   "id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "name": "Taglik 3 (5-9 kg), 60 dona",
+   "article": "TGL-3",
+   "category": "Gigiyena",
+   "unit_cost": 112000
+  },
+  {
+   "id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "name": "Taglik-trusik 5 (12-17 kg), 40 dona",
+   "article": "TGT-5",
+   "category": "Gigiyena",
+   "unit_cost": 125000
+  },
+  {
+   "id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "name": "Nam salfetka, 72 dona",
+   "article": "NSF-72",
+   "category": "Gigiyena",
+   "unit_cost": 14000
+  },
+  {
+   "id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "name": "Bolalar shampuni, 300 ml",
+   "article": "SHM-300",
+   "category": "Gigiyena",
+   "unit_cost": 32000
+  },
+  {
+   "id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "name": "Bolalar kremi, 100 ml",
+   "article": "KRM-100",
+   "category": "Gigiyena",
+   "unit_cost": 27000
+  },
+  {
+   "id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "name": "Quruq sut aralashmasi 1 (0-6 oy), 800 g",
+   "article": "QSA-1",
+   "category": "Bolalar ovqati",
+   "unit_cost": 165000
+  },
+  {
+   "id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "name": "Quruq sut aralashmasi 2 (6-12 oy), 800 g",
+   "article": "QSA-2",
+   "category": "Bolalar ovqati",
+   "unit_cost": 158000
+  },
+  {
+   "id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "name": "Bo'tqa grechka, 200 g",
+   "article": "BTG-200",
+   "category": "Bolalar ovqati",
+   "unit_cost": 29000
+  },
+  {
+   "id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "name": "Meva pyuresi olma, 90 g",
+   "article": "MPO-90",
+   "category": "Bolalar ovqati",
+   "unit_cost": 9500
+  },
+  {
+   "id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "name": "Aravacha 3 in 1",
+   "article": "ARV-31",
+   "category": "Aravacha va mebel",
+   "unit_cost": 2900000
+  },
+  {
+   "id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "name": "Aravacha yengil (sayr uchun)",
+   "article": "ARV-SY",
+   "category": "Aravacha va mebel",
+   "unit_cost": 1350000
+  },
+  {
+   "id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "name": "Avtokreslo 0-13 kg",
+   "article": "AVK-013",
+   "category": "Aravacha va mebel",
+   "unit_cost": 1100000
+  },
+  {
+   "id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "name": "Bolalar karavoti",
+   "article": "KRV-01",
+   "category": "Aravacha va mebel",
+   "unit_cost": 1600000
+  },
+  {
+   "id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "name": "Ovqatlantirish stulchasi",
+   "article": "OVS-01",
+   "category": "Aravacha va mebel",
+   "unit_cost": 780000
+  },
+  {
+   "id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "name": "Yurgizgich",
+   "article": "YRG-01",
+   "category": "Aravacha va mebel",
+   "unit_cost": 450000
+  },
+  {
+   "id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "name": "Velosiped 3 g'ildirakli",
+   "article": "VLS-3",
+   "category": "Aravacha va mebel",
+   "unit_cost": 690000
+  },
+  {
+   "id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "name": "Termos bolalar, 350 ml",
+   "article": "TRM-350",
+   "category": "Aksessuarlar",
+   "unit_cost": 85000
+  },
+  {
+   "id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "name": "Butilka, 250 ml",
+   "article": "BTL-250",
+   "category": "Aksessuarlar",
+   "unit_cost": 48000
+  },
+  {
+   "id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "name": "So'rg'ich, 2 dona",
+   "article": "SRG-2",
+   "category": "Aksessuarlar",
+   "unit_cost": 35000
+  },
+  {
+   "id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "name": "Bolalar vannasi",
+   "article": "VNN-01",
+   "category": "Aksessuarlar",
+   "unit_cost": 140000
+  }
+ ],
+ "positions": [
+  {
+   "product_id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 11,
+   "sold_short": 1
+  },
+  {
+   "product_id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 34,
+   "sold_long": 15,
+   "sold_short": 2
+  },
+  {
+   "product_id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 14,
+   "sold_short": 4
+  },
+  {
+   "product_id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 5,
+   "stock_days": 32,
+   "sold_long": 3,
+   "sold_short": 2
+  },
+  {
+   "product_id": "3cb81255-1d6e-54b0-8228-ab1c47297d0d",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 6,
+   "stock_days": 33,
+   "sold_long": 3,
+   "sold_short": 2
+  },
+  {
+   "product_id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 20,
+   "sold_short": 4
+  },
+  {
+   "product_id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 35,
+   "sold_long": 19,
+   "sold_short": 1
+  },
+  {
+   "product_id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 33,
+   "sold_long": 15,
+   "sold_short": 5
+  },
+  {
+   "product_id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 19,
+   "sold_short": 4
+  },
+  {
+   "product_id": "7ab6b0c9-d883-58db-8d7f-ac02fac8d9ba",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 9,
+   "stock_days": 34,
+   "sold_long": 7,
+   "sold_short": 0
+  },
+  {
+   "product_id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 5,
+   "stock_days": 34,
+   "sold_long": 24,
+   "sold_short": 6
+  },
+  {
+   "product_id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 7,
+   "stock_days": 34,
+   "sold_long": 17,
+   "sold_short": 9
+  },
+  {
+   "product_id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 5,
+   "stock_days": 36,
+   "sold_long": 14,
+   "sold_short": 3
+  },
+  {
+   "product_id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 24,
+   "sold_short": 5
+  },
+  {
+   "product_id": "37af8f8d-9c1f-5edc-bdbd-ddde123777b0",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 7,
+   "stock_days": 36,
+   "sold_long": 8,
+   "sold_short": 2
+  },
+  {
+   "product_id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 35,
+   "sold_long": 12,
+   "sold_short": 3
+  },
+  {
+   "product_id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 32,
+   "sold_long": 13,
+   "sold_short": 5
+  },
+  {
+   "product_id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 6,
+   "stock_days": 33,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 17,
+   "sold_short": 0
+  },
+  {
+   "product_id": "da5803e0-3ceb-503b-8983-2d63812195c0",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 5,
+   "stock_days": 35,
+   "sold_long": 7,
+   "sold_short": 0
+  },
+  {
+   "product_id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 9,
+   "stock_days": 12,
+   "sold_long": 14,
+   "sold_short": 4
+  },
+  {
+   "product_id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 7,
+   "stock_days": 7,
+   "sold_long": 5,
+   "sold_short": 2
+  },
+  {
+   "product_id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 17,
+   "stock_days": 8,
+   "sold_long": 18,
+   "sold_short": 7
+  },
+  {
+   "product_id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 3,
+   "stock_days": 27,
+   "sold_long": 5,
+   "sold_short": 1
+  },
+  {
+   "product_id": "437b1446-c2a7-5f8d-9cf0-196073d4f6c9",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 37,
+   "sold_long": 4,
+   "sold_short": 2
+  },
+  {
+   "product_id": "97673569-4630-524e-8715-32158d7317fb",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 13,
+   "stock_days": 36,
+   "sold_long": 10,
+   "sold_short": 5
+  },
+  {
+   "product_id": "97673569-4630-524e-8715-32158d7317fb",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 11,
+   "stock_days": 10,
+   "sold_long": 16,
+   "sold_short": 4
+  },
+  {
+   "product_id": "97673569-4630-524e-8715-32158d7317fb",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 10,
+   "stock_days": 10,
+   "sold_long": 14,
+   "sold_short": 4
+  },
+  {
+   "product_id": "97673569-4630-524e-8715-32158d7317fb",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 6,
+   "stock_days": 19,
+   "sold_long": 10,
+   "sold_short": 2
+  },
+  {
+   "product_id": "97673569-4630-524e-8715-32158d7317fb",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 24,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 5,
+   "stock_days": 7,
+   "sold_long": 12,
+   "sold_short": 2
+  },
+  {
+   "product_id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 10,
+   "stock_days": 11,
+   "sold_long": 19,
+   "sold_short": 3
+  },
+  {
+   "product_id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 6,
+   "stock_days": 16,
+   "sold_long": 16,
+   "sold_short": 1
+  },
+  {
+   "product_id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 9,
+   "stock_days": 18,
+   "sold_long": 18,
+   "sold_short": 3
+  },
+  {
+   "product_id": "8da204d1-3720-5112-9c1f-7050a1d4e113",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 15,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 5,
+   "stock_days": 15,
+   "sold_long": 13,
+   "sold_short": 2
+  },
+  {
+   "product_id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 12,
+   "sold_long": 12,
+   "sold_short": 3
+  },
+  {
+   "product_id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 19,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 15,
+   "stock_days": 6,
+   "sold_long": 23,
+   "sold_short": 3
+  },
+  {
+   "product_id": "e8cb70db-0b35-5bf9-a658-e189ecceb278",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 39,
+   "sold_long": 7,
+   "sold_short": 1
+  },
+  {
+   "product_id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 76,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 77,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 76,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c6d14c5a-e895-5a18-a235-82e54a5e0140",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 77,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 1,
+   "stock_days": 73,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 74,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "01c23cce-6e0b-568b-ac9f-fcf549826789",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 76,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 73,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "dcb89526-ff09-5a78-ac35-d0b48caae6c5",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 76,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 3,
+   "stock_days": 74,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 2,
+   "stock_days": 73,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 4,
+   "stock_days": 73,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 1,
+   "stock_days": 76,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "39c00289-a351-57e1-bed8-a29ccf3e5319",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 76,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 4,
+   "stock_days": 40,
+   "sold_long": 8,
+   "sold_short": 0
+  },
+  {
+   "product_id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 35,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 5,
+   "stock_days": 26,
+   "sold_long": 10,
+   "sold_short": 1
+  },
+  {
+   "product_id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 16,
+   "sold_long": 6,
+   "sold_short": 0
+  },
+  {
+   "product_id": "07b34bc7-9bec-580a-8619-fcafcdf028cd",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 19,
+   "sold_long": 2,
+   "sold_short": 1
+  },
+  {
+   "product_id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 10,
+   "stock_days": 13,
+   "sold_long": 14,
+   "sold_short": 4
+  },
+  {
+   "product_id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 6,
+   "stock_days": 40,
+   "sold_long": 7,
+   "sold_short": 3
+  },
+  {
+   "product_id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 6,
+   "stock_days": 8,
+   "sold_long": 5,
+   "sold_short": 2
+  },
+  {
+   "product_id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 7,
+   "sold_long": 4,
+   "sold_short": 3
+  },
+  {
+   "product_id": "5d1566d2-f30b-5987-bb8a-6143e8cbef6e",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 9,
+   "sold_long": 8,
+   "sold_short": 2
+  },
+  {
+   "product_id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 4,
+   "stock_days": 22,
+   "sold_long": 7,
+   "sold_short": 2
+  },
+  {
+   "product_id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 13,
+   "sold_long": 8,
+   "sold_short": 0
+  },
+  {
+   "product_id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 24,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 6,
+   "stock_days": 40,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "51871f39-b060-5d92-bb92-8c6849d898e3",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 8,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "2e345831-51d8-5551-91de-6095418e1810",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 9,
+   "stock_days": 10,
+   "sold_long": 6,
+   "sold_short": 5
+  },
+  {
+   "product_id": "2e345831-51d8-5551-91de-6095418e1810",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 5,
+   "stock_days": 38,
+   "sold_long": 11,
+   "sold_short": 3
+  },
+  {
+   "product_id": "2e345831-51d8-5551-91de-6095418e1810",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 5,
+   "stock_days": 25,
+   "sold_long": 9,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2e345831-51d8-5551-91de-6095418e1810",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 9,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2e345831-51d8-5551-91de-6095418e1810",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 10,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 7,
+   "stock_days": 35,
+   "sold_long": 6,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 5,
+   "stock_days": 22,
+   "sold_long": 8,
+   "sold_short": 2
+  },
+  {
+   "product_id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 29,
+   "sold_long": 8,
+   "sold_short": 1
+  },
+  {
+   "product_id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 6,
+   "stock_days": 21,
+   "sold_long": 10,
+   "sold_short": 1
+  },
+  {
+   "product_id": "2b4f1e24-1a44-5f09-a344-bcf0f05f90bd",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 21,
+   "sold_long": 7,
+   "sold_short": 0
+  },
+  {
+   "product_id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 8,
+   "stock_days": 23,
+   "sold_long": 5,
+   "sold_short": 3
+  },
+  {
+   "product_id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 16,
+   "sold_long": 11,
+   "sold_short": 0
+  },
+  {
+   "product_id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 35,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 5,
+   "stock_days": 32,
+   "sold_long": 10,
+   "sold_short": 0
+  },
+  {
+   "product_id": "0b2f9016-0da8-5511-9044-b5498a079bf7",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 27,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 7,
+   "sold_short": 2
+  },
+  {
+   "product_id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 5,
+   "sold_short": 2
+  },
+  {
+   "product_id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 11,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 40,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "bf8ad68c-9e77-599a-a032-5199bced3908",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 40,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 37,
+   "sold_long": 9,
+   "sold_short": 4
+  },
+  {
+   "product_id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 11,
+   "sold_short": 5
+  },
+  {
+   "product_id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 10,
+   "sold_short": 4
+  },
+  {
+   "product_id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 10,
+   "sold_short": 2
+  },
+  {
+   "product_id": "d130045d-d26e-53c6-b08b-151f1882ec57",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 37,
+   "sold_long": 6,
+   "sold_short": 2
+  },
+  {
+   "product_id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 12,
+   "sold_short": 2
+  },
+  {
+   "product_id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 37,
+   "sold_long": 14,
+   "sold_short": 1
+  },
+  {
+   "product_id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 36,
+   "sold_long": 6,
+   "sold_short": 2
+  },
+  {
+   "product_id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 12,
+   "sold_short": 3
+  },
+  {
+   "product_id": "94b1f998-08db-56ea-ae7a-e5ebd78205fc",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 39,
+   "sold_long": 8,
+   "sold_short": 0
+  },
+  {
+   "product_id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 1,
+   "stock_days": 38,
+   "sold_long": 6,
+   "sold_short": 1
+  },
+  {
+   "product_id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 6,
+   "sold_short": 2
+  },
+  {
+   "product_id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 4,
+   "stock_days": 38,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 9,
+   "sold_short": 0
+  },
+  {
+   "product_id": "47371a67-e6a2-5207-af56-54e49ca16540",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 5,
+   "stock_days": 39,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 33,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 34,
+   "sold_long": 5,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 18,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 1,
+   "stock_days": 27,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c5a7dd83-feaf-57f8-9b7d-44c7d1bbbea7",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 17,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 27,
+   "sold_long": 5,
+   "sold_short": 1
+  },
+  {
+   "product_id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 2,
+   "stock_days": 24,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 21,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 1,
+   "stock_days": 39,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "cef4a801-e788-5290-ade3-bd52e6b0e7c4",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 8,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 33,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 34,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 12,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 26,
+   "sold_long": 6,
+   "sold_short": 2
+  },
+  {
+   "product_id": "e3087ea5-0bf8-5f1f-bd18-34e27e60d43b",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 29,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 11,
+   "sold_short": 2
+  },
+  {
+   "product_id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 2,
+   "stock_days": 40,
+   "sold_long": 10,
+   "sold_short": 5
+  },
+  {
+   "product_id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 7,
+   "stock_days": 41,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 13,
+   "sold_short": 0
+  },
+  {
+   "product_id": "90760ba3-58e0-5a81-bd9b-fb52df87318d",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 43,
+   "sold_long": 10,
+   "sold_short": 2
+  },
+  {
+   "product_id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 6,
+   "sold_short": 2
+  },
+  {
+   "product_id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 10,
+   "sold_short": 0
+  },
+  {
+   "product_id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 7,
+   "sold_short": 0
+  },
+  {
+   "product_id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 49,
+   "sold_long": 4,
+   "sold_short": 4
+  },
+  {
+   "product_id": "88b7d770-4e43-5ca2-ba43-de7a42836cda",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 47,
+   "sold_long": 6,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 84,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "bdc6b6fa-2a1b-5f1e-b4fa-f2dcbef7eeb4",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 5,
+   "stock_days": 38,
+   "sold_long": 11,
+   "sold_short": 3
+  },
+  {
+   "product_id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 20,
+   "sold_long": 7,
+   "sold_short": 1
+  },
+  {
+   "product_id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 29,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 10,
+   "stock_days": 7,
+   "sold_long": 13,
+   "sold_short": 5
+  },
+  {
+   "product_id": "2ba0cc82-d3d6-5ab6-9f00-8dd5d71ab8f6",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 5,
+   "stock_days": 26,
+   "sold_long": 9,
+   "sold_short": 2
+  },
+  {
+   "product_id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 9,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 2,
+   "stock_days": 8,
+   "sold_long": 5,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 28,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 3,
+   "stock_days": 37,
+   "sold_long": 6,
+   "sold_short": 1
+  },
+  {
+   "product_id": "c9a68df6-8532-566b-8739-49f932c97d1a",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 16,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 4,
+   "stock_days": 22,
+   "sold_long": 8,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 30,
+   "sold_long": 9,
+   "sold_short": 1
+  },
+  {
+   "product_id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 10,
+   "sold_long": 5,
+   "sold_short": 1
+  },
+  {
+   "product_id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 5,
+   "stock_days": 36,
+   "sold_long": 8,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f5894651-d6b5-536a-9bd8-5c925fdbaadf",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 23,
+   "sold_long": 5,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 65,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f17face9-217c-53d5-8e3a-820f95fdaf53",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 66,
+   "sold_long": 2,
+   "sold_short": 2
+  },
+  {
+   "product_id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 17,
+   "stock_days": 21,
+   "sold_long": 55,
+   "sold_short": 7
+  },
+  {
+   "product_id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 24,
+   "stock_days": 21,
+   "sold_long": 37,
+   "sold_short": 9
+  },
+  {
+   "product_id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 9,
+   "stock_days": 18,
+   "sold_long": 75,
+   "sold_short": 20
+  },
+  {
+   "product_id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 23,
+   "stock_days": 17,
+   "sold_long": 46,
+   "sold_short": 10
+  },
+  {
+   "product_id": "19ff467d-78ac-5dc4-98f9-8b647faba557",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 33,
+   "stock_days": 18,
+   "sold_long": 16,
+   "sold_short": 6
+  },
+  {
+   "product_id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 17,
+   "stock_days": 6,
+   "sold_long": 42,
+   "sold_short": 8
+  },
+  {
+   "product_id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 23,
+   "stock_days": 6,
+   "sold_long": 33,
+   "sold_short": 3
+  },
+  {
+   "product_id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 19,
+   "stock_days": 38,
+   "sold_long": 52,
+   "sold_short": 14
+  },
+  {
+   "product_id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 24,
+   "stock_days": 18,
+   "sold_long": 36,
+   "sold_short": 6
+  },
+  {
+   "product_id": "514187a5-16b4-5d1f-b5ef-2d83a5910baf",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 19,
+   "stock_days": 25,
+   "sold_long": 25,
+   "sold_short": 7
+  },
+  {
+   "product_id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 28,
+   "stock_days": 17,
+   "sold_long": 49,
+   "sold_short": 17
+  },
+  {
+   "product_id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 22,
+   "stock_days": 27,
+   "sold_long": 24,
+   "sold_short": 11
+  },
+  {
+   "product_id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 29,
+   "stock_days": 25,
+   "sold_long": 43,
+   "sold_short": 9
+  },
+  {
+   "product_id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 20,
+   "stock_days": 8,
+   "sold_long": 19,
+   "sold_short": 11
+  },
+  {
+   "product_id": "f4bc4778-81cc-5215-a922-dcb3ed275cc0",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 11,
+   "stock_days": 20,
+   "sold_long": 10,
+   "sold_short": 5
+  },
+  {
+   "product_id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 58,
+   "stock_days": 33,
+   "sold_long": 146,
+   "sold_short": 26
+  },
+  {
+   "product_id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 44,
+   "stock_days": 36,
+   "sold_long": 91,
+   "sold_short": 16
+  },
+  {
+   "product_id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 71,
+   "stock_days": 22,
+   "sold_long": 124,
+   "sold_short": 28
+  },
+  {
+   "product_id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 25,
+   "stock_days": 21,
+   "sold_long": 53,
+   "sold_short": 13
+  },
+  {
+   "product_id": "c5d4fb39-542e-58d2-9d2f-da52195bf915",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 26,
+   "stock_days": 35,
+   "sold_long": 53,
+   "sold_short": 10
+  },
+  {
+   "product_id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 14,
+   "stock_days": 37,
+   "sold_long": 15,
+   "sold_short": 5
+  },
+  {
+   "product_id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 7,
+   "stock_days": 26,
+   "sold_long": 10,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 13,
+   "stock_days": 17,
+   "sold_long": 19,
+   "sold_short": 1
+  },
+  {
+   "product_id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 20,
+   "sold_long": 4,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f54b4960-b4a6-56ac-8b26-cebbaacdeaf2",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 20,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 9,
+   "stock_days": 7,
+   "sold_long": 28,
+   "sold_short": 5
+  },
+  {
+   "product_id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 8,
+   "stock_days": 40,
+   "sold_long": 10,
+   "sold_short": 5
+  },
+  {
+   "product_id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 8,
+   "stock_days": 6,
+   "sold_long": 27,
+   "sold_short": 3
+  },
+  {
+   "product_id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 11,
+   "stock_days": 15,
+   "sold_long": 7,
+   "sold_short": 4
+  },
+  {
+   "product_id": "6b156ced-b6f2-5c84-8d75-66b78009e835",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 31,
+   "sold_long": 12,
+   "sold_short": 1
+  },
+  {
+   "product_id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 9,
+   "stock_days": 24,
+   "sold_long": 31,
+   "sold_short": 3
+  },
+  {
+   "product_id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 10,
+   "stock_days": 20,
+   "sold_long": 21,
+   "sold_short": 6
+  },
+  {
+   "product_id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 20,
+   "sold_long": 37,
+   "sold_short": 13
+  },
+  {
+   "product_id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 12,
+   "stock_days": 22,
+   "sold_long": 19,
+   "sold_short": 1
+  },
+  {
+   "product_id": "d43f2ac3-b662-50ae-816e-2d0507dda640",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 14,
+   "stock_days": 24,
+   "sold_long": 12,
+   "sold_short": 3
+  },
+  {
+   "product_id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 27,
+   "stock_days": 28,
+   "sold_long": 35,
+   "sold_short": 13
+  },
+  {
+   "product_id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 10,
+   "stock_days": 8,
+   "sold_long": 10,
+   "sold_short": 2
+  },
+  {
+   "product_id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 16,
+   "stock_days": 38,
+   "sold_long": 37,
+   "sold_short": 9
+  },
+  {
+   "product_id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 11,
+   "stock_days": 24,
+   "sold_long": 20,
+   "sold_short": 5
+  },
+  {
+   "product_id": "6de394db-1798-52d7-833b-63b82b3e6ff6",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 5,
+   "stock_days": 39,
+   "sold_long": 8,
+   "sold_short": 1
+  },
+  {
+   "product_id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 24,
+   "stock_days": 38,
+   "sold_long": 42,
+   "sold_short": 7
+  },
+  {
+   "product_id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 21,
+   "stock_days": 40,
+   "sold_long": 35,
+   "sold_short": 3
+  },
+  {
+   "product_id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 30,
+   "stock_days": 21,
+   "sold_long": 37,
+   "sold_short": 12
+  },
+  {
+   "product_id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 18,
+   "stock_days": 18,
+   "sold_long": 16,
+   "sold_short": 8
+  },
+  {
+   "product_id": "ebf55864-9387-51cc-891a-bbfce543b0ad",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 19,
+   "stock_days": 28,
+   "sold_long": 7,
+   "sold_short": 7
+  },
+  {
+   "product_id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 52,
+   "stock_days": 39,
+   "sold_long": 91,
+   "sold_short": 21
+  },
+  {
+   "product_id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 26,
+   "stock_days": 29,
+   "sold_long": 59,
+   "sold_short": 15
+  },
+  {
+   "product_id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 57,
+   "stock_days": 18,
+   "sold_long": 112,
+   "sold_short": 32
+  },
+  {
+   "product_id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 43,
+   "stock_days": 6,
+   "sold_long": 44,
+   "sold_short": 16
+  },
+  {
+   "product_id": "54e73dce-28d2-518d-a803-8e7d1683b6d1",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 13,
+   "stock_days": 37,
+   "sold_long": 32,
+   "sold_short": 6
+  },
+  {
+   "product_id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 70,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 68,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 70,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "ca0ba598-a40c-547a-8d18-60acbf4478d2",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 71,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 1,
+   "stock_days": 30,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 11,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 25,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 4,
+   "stock_days": 9,
+   "sold_long": 6,
+   "sold_short": 0
+  },
+  {
+   "product_id": "c9546d1b-0198-5170-bdd2-193054a3424a",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 7,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 0,
+   "stock_days": null,
+   "sold_long": 4,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 60,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 4,
+   "stock_days": 56,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 1,
+   "stock_days": 57,
+   "sold_long": 3,
+   "sold_short": 2
+  },
+  {
+   "product_id": "f73eeede-7a68-5f73-85d4-1da9aeca0114",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 56,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 1,
+   "stock_days": 32,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 27,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 36,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 1,
+   "stock_days": 12,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e25b05a5-9424-5f30-abc6-cf0312baca7e",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 28,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 3,
+   "stock_days": 21,
+   "sold_long": 2,
+   "sold_short": 1
+  },
+  {
+   "product_id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 2,
+   "stock_days": 8,
+   "sold_long": 3,
+   "sold_short": 1
+  },
+  {
+   "product_id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 29,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 33,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "05d4bc90-c96e-5f6a-9bc3-3ba4ea8c165a",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 33,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 6,
+   "sold_long": 2,
+   "sold_short": 1
+  },
+  {
+   "product_id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 1,
+   "stock_days": 40,
+   "sold_long": 3,
+   "sold_short": 0
+  },
+  {
+   "product_id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 1,
+   "stock_days": 32,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 40,
+   "sold_long": 2,
+   "sold_short": 1
+  },
+  {
+   "product_id": "a3cfb640-54ad-556c-b20e-e15c93659a6e",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 31,
+   "sold_long": 1,
+   "sold_short": 1
+  },
+  {
+   "product_id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 2,
+   "stock_days": 97,
+   "sold_long": 1,
+   "sold_short": 0
+  },
+  {
+   "product_id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 3,
+   "stock_days": 95,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 94,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 3,
+   "stock_days": 95,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "41c5e7ed-c668-5060-a6c6-fe1d3425e018",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 3,
+   "stock_days": 98,
+   "sold_long": 0,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 6,
+   "stock_days": 37,
+   "sold_long": 8,
+   "sold_short": 3
+  },
+  {
+   "product_id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 4,
+   "stock_days": 13,
+   "sold_long": 3,
+   "sold_short": 3
+  },
+  {
+   "product_id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 3,
+   "stock_days": 18,
+   "sold_long": 9,
+   "sold_short": 0
+  },
+  {
+   "product_id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 3,
+   "stock_days": 29,
+   "sold_long": 4,
+   "sold_short": 2
+  },
+  {
+   "product_id": "e0188e12-b5d4-5204-8fe5-2256ce061e39",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 1,
+   "stock_days": 19,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 14,
+   "stock_days": 15,
+   "sold_long": 17,
+   "sold_short": 7
+  },
+  {
+   "product_id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 16,
+   "stock_days": 22,
+   "sold_long": 9,
+   "sold_short": 7
+  },
+  {
+   "product_id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 13,
+   "stock_days": 14,
+   "sold_long": 21,
+   "sold_short": 0
+  },
+  {
+   "product_id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 7,
+   "stock_days": 26,
+   "sold_long": 10,
+   "sold_short": 3
+  },
+  {
+   "product_id": "d1185643-2d73-5e42-88cf-5f580e13b4de",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 34,
+   "sold_long": 8,
+   "sold_short": 1
+  },
+  {
+   "product_id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 8,
+   "stock_days": 12,
+   "sold_long": 12,
+   "sold_short": 1
+  },
+  {
+   "product_id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 6,
+   "stock_days": 12,
+   "sold_long": 11,
+   "sold_short": 4
+  },
+  {
+   "product_id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 10,
+   "stock_days": 9,
+   "sold_long": 18,
+   "sold_short": 5
+  },
+  {
+   "product_id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 8,
+   "stock_days": 30,
+   "sold_long": 24,
+   "sold_short": 3
+  },
+  {
+   "product_id": "46c3edc8-082a-52d4-a60f-fc4e5c49ad2a",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 4,
+   "stock_days": 18,
+   "sold_long": 13,
+   "sold_short": 3
+  },
+  {
+   "product_id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "store_id": "0f1c14f9-f8de-57cd-a1a5-7f30c5e0265a",
+   "stock": 4,
+   "stock_days": 13,
+   "sold_long": 6,
+   "sold_short": 0
+  },
+  {
+   "product_id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "store_id": "4b13a0fb-29f4-58d9-9dab-6bdf95da04c6",
+   "stock": 8,
+   "stock_days": 12,
+   "sold_long": 5,
+   "sold_short": 3
+  },
+  {
+   "product_id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "store_id": "67893e09-284c-5069-8cd6-7f0793b99c7c",
+   "stock": 2,
+   "stock_days": 34,
+   "sold_long": 2,
+   "sold_short": 0
+  },
+  {
+   "product_id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "store_id": "41ae7439-d543-59bc-a0d9-ee63744a6d18",
+   "stock": 2,
+   "stock_days": 31,
+   "sold_long": 4,
+   "sold_short": 1
+  },
+  {
+   "product_id": "a5ef2bae-eac3-57a5-be67-e1d2496b763f",
+   "store_id": "e1aed186-ee63-5269-910b-7d9e51c686ad",
+   "stock": 2,
+   "stock_days": 36,
+   "sold_long": 4,
+   "sold_short": 0
+  }
+ ]
+}
